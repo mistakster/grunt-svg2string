@@ -1,5 +1,7 @@
 # grunt-svg2string
 
+> **This package is no longer maintained.** It won't receive fixes, including security fixes.
+
 > Transforms a SVG file into a JavaScript string
 
 ## Getting Started
